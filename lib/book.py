@@ -13,7 +13,8 @@ class Book:
         if isinstance(value, int):
             self._page_count = value
         else:
-            print("Page count must be an integer.")    
+            print("page_count must be an integer")
+            self._page_count = 0    
 
     def turn_page(self):
         print("Flipping the page...wow, you read fast!")

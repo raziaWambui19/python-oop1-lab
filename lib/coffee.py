@@ -11,10 +11,10 @@ class Coffee:
     
     @size.setter
     def size(self, value):
-        if value in ['small', 'medium', 'large']:
+        if value in ['Small', 'Medium', 'Large']:
             self._size = value
         else:
-            print("Size must be 'small', 'medium', or 'large'.")
+            print("size must be 'Small', 'Medium', or 'Large'.")
 
     def repair(self):
         print("This coffee has been repaired.")
