@@ -16,6 +16,6 @@ class Book:
             print("Page count must be an integer.")    
 
     def turn_page(self):
-        print("Turning the page...")
+        print("Flipping the page...wow, you read fast!")
 
         
